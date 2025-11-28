@@ -1,0 +1,125 @@
+*{
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: 'Poppins', sans-serif;
+}
+
+body {
+    background-color: #f2f2f2;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    height: 100vh;
+}
+
+.container {
+    background: white;
+    display: flex;
+    border-radius: 20px;
+    box-shadow: 0 5px 20px rgba(0, 0, 0, 0.1);
+    overflow: hidden;
+    max-width: 700px;
+}
+
+.result-box {
+    background: linear-gradient(to bottom, #7755ff, #2f2ce9);
+    color: white;
+    text-align: center;
+    padding: 2rem;
+    width: 50%;
+}
+
+.result-box h3 {
+  font-size: 1.2rem;
+  opacity: 0.8;
+}
+
+.circle {
+  background: linear-gradient(to bottom, #4e21ca, #2421ca);
+  width: 150px;
+  height: 150px;
+  border-radius: 50%;
+  margin: 2rem auto;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+}
+
+.circle h1 {
+ font-size: 3rem;
+  margin-bottom: 0.3rem;
+}
+
+.result-box h2 {
+  margin-top: 1rem;
+  font-size: 1.8rem;
+}
+
+.desc {
+  margin-top: 1rem;
+  font-size: 0.9rem;
+  opacity: 0.8;
+}
+
+.summary-box {
+  padding: 2rem;
+  width: 50%;
+}
+
+.summary-box h3 {
+font-size: 1.2rem;
+  margin-bottom: 1.5rem;
+}
+
+.summary-item {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  border-radius: 10px;
+  padding: 0.8rem 1rem;
+  margin-bottom: 1rem;
+}
+
+.summary-item p {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+}
+
+.reaction {
+  background-color: #fff6f5;
+  color: #ff5757;
+}
+
+.memory {
+  background-color: #fffbf2;
+  color: #ffb21e;
+}
+.verbal {
+  background-color: #f2fbfa;
+  color: #00bd91;
+}
+
+.visual {
+  background-color: #f3f3fd;
+  color: #1125d6;
+}
+
+button.continue {
+  width: 100%;
+  border: none;
+  outline: none;
+  background: linear-gradient(to bottom, #7755ff, #2f2ce9);
+  color: white;
+  padding: 0.8rem;
+  border-radius: 30px;
+  font-size: 1rem;
+  cursor: pointer;
+  transition: 0.3s ease;
+}
+
+button.continue:hover {
+  background: linear-gradient(to bottom, #2f2ce9, #7755ff);
+}
